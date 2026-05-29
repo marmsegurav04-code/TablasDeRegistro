@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset = "UTF-8">
+        <title>Registro de Estudiantes</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <div class="contenedor">
+            <h1>Registro de Estudiantes</h1>
+
+            <div class="formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre">
+
+                <label>Cuentas</label>
+                <input type="email" id="cuentas">
+
+                <label>Carrera</label>
+                <input type="text" id="carrera">
+
+                <button id="btnAgregar">Agregar</button>
+                
+            </div>
+
+            <h2>Listado de Estudiantes</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>Nombre</th>
+                            <th>Cuentas</th>
+                            <th>Carrera</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaEstudiantes">
+                    </tbody>
+                </table>
+        </div>
+
+        <script src="renderer.js"></script>
+    </body>
+</html>
